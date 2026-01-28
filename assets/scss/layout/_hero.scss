@@ -1,0 +1,21 @@
+@use "../abstracts/mixins";
+@use "../abstracts/variables";
+
+.hero {
+  // position: relative;
+  &__title {
+    font-family: variables.$sb-font-display;
+    font-size: 5rem;
+    color: map-get(variables.$sb-colores, "brand-black");
+  }
+  &__img {
+    width: 100%;
+    height: auto;
+    position: relative;
+    bottom: 0;
+
+    @include mixins.respond-to("tablet") {
+      right: 0;
+    }
+  }
+}

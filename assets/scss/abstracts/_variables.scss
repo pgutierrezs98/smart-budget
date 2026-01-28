@@ -1,0 +1,18 @@
+// Mapa de colores de Smart Budget
+
+$sb-colores: (
+  brand-primary: #c0fe04,
+  brand-accent: #3f01fb,
+  brand-dark: #263238,
+  brand-black: #000000,
+  brand-medium: #29324f,
+  brand-light: #f1edfe,
+);
+$body-bg: map-get($sb-colores, "brand-primary");
+
+// Fuente o tipografía
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+$sb-font: "Montserrat", sans-serif;
+$sb-font-display: "Maratype", sans-serif;
+$sb-font-retro: "Better VCR", monospace;

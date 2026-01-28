@@ -1,0 +1,22 @@
+@use "../abstracts/variables";
+@use "sass:map";
+
+.card {
+  // Aplicar Maratype al título
+  &-title {
+    font-family: variables.$sb-font-display;
+    font-size: 1.5rem; // Puedes ajustar el tamaño aquí
+  }
+
+  // Aplicar Better VCR al texto
+  &-text {
+    font-family: variables.$sb-font-retro;
+    font-size: 1rem; // Puedes ajustar el tamaño aquí
+  }
+
+  // Estilos que ya tenías para los iconos
+  i {
+    font-size: 2rem;
+    color: map.get(variables.$sb-colores, "brand-black");
+  }
+}
